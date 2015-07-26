@@ -10,7 +10,9 @@ SourceForge.
 - Search for the exact commit number corresponding to FidoCadJ
     revisions (i.e. what is the commit code corresponding to
     v0.24.4? and v0.24.3?). So, we can make them available here
-    on GitHub.
+    on GitHub. Particularly important would be the v0.24.3, 
+    since it is the last one compatible with Java 1.5, useful
+    for older computers.
 
 - Move the website from http://fidocadj.sourceforge.net/ and
     update all the links so they point here on GitHub.
