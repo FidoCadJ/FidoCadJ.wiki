@@ -3,7 +3,7 @@ The following is a list of **proposals about FidoCadJ web site**. We are going t
  2. _the internationalization of website_
 
 **General website polishing and improvement, good proposal:**
-* Change the menu item text "about" in a more immediate and traditional "home"
+* Change the menu item text "about" in a more immediate and traditional "home" **[DONE !]**
 * Keep the resources as Image in the right place, not at the same level of pages
 * Delete the current "download" link in the menu and add a big Download button with most popular version. The user will choice other versions from a selector menu. The download page, will remain as reference and for additional information.
 * The former Download button will be "Development" or "contribute", a brand new page with information for good men that want help us!
