@@ -8,7 +8,7 @@ The following is a list of **proposals about FidoCadJ web site**. We are going t
 * Delete the current "download" link in the menu and add a big Download button with most popular version. The user will choice other versions from a selector menu. The download page, will remain as reference and for additional information.
 * The former Download button will be "Development" or "contribute", a brand new page with information for good men that want help us!
 * The images name all around the website will be Search Engine Optimized
-* All the code, will be minified throw an external free web service. The native code will be preserved in a noidexed folder
+* CSS code, will be minified throw an external free web service. The native code will be preserved in a noidexed folder
 * I will create a robots.txt file
 * The CSS style selectors will be polished and the current use of classes where not needed, edited
 * The FAQ page will have a dynamic index on top of content, when is visited with a mobile device
@@ -22,8 +22,7 @@ The following is a list of **proposals about FidoCadJ web site**. We are going t
 * Will be necessary to have a language selection buttons set or menu
 * A good cookie system will be added for language preferences preservation
 * I will translate the website content in Italian by myself
-* **We need to make a decision about translated content managment (JS or a Java generator)**
-
+* All the pages will be PHP coded. We will run it locally. From that moment, we need to save the generated HTML code, localized by languages, and paste in the pubblic old but gold HTML page file. But if we will move the web site on a server that can run PHP, or Git changes its policy about server side script execution, we will have a ready to go dynamic PHP web site.
 
 If someone want to partecipate in website development, I suppose can use this file. 
 
