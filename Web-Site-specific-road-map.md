@@ -11,7 +11,7 @@ The following is a list of **proposals about FidoCadJ web site**. We are going t
 * CSS code, will be minified throw an external free web service. The native code will be preserved in a noidexed folder
 * I will create a robots.txt file
 * The CSS style selectors will be polished and the current use of classes where not needed, edited
-* The FAQ page will have a dynamic index on top of content, when is visited with a mobile device
+* The FAQ page will have a dynamic index on top of content, when is visited with a mobile device **[DONE !]**
 * Google Analytics js script will be added. (DarwinNE, you need to open a free analytics account with big G)
 * I will add meta-description tags on all pages
 * I will try to make tables more responsive
