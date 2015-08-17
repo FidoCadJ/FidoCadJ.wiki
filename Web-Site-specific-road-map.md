@@ -4,7 +4,7 @@ The following is a list of **proposals about FidoCadJ web site**. We are going t
 
 **General website polishing and improvement, good proposal:**
 * Change the menu item text "about" in a more immediate and traditional "home" **[DONE !]**
-* Keep the resources as Image in the right place, not at the same level of pages
+* Keep the resources as Image in the right place, not at the same level of pages **[DONE !]**
 * Delete the current "download" link in the menu and add a big Download button with most popular version. The user will choice other versions from a selector menu. The download page, will remain as reference and for additional information.
 * The former Download button will be "Development" or "contribute", a brand new page with information for good men that want help us!
 * The images name all around the website will be Search Engine Optimized
@@ -13,7 +13,7 @@ The following is a list of **proposals about FidoCadJ web site**. We are going t
 * The CSS style selectors will be polished and the current use of classes where not needed, edited
 * The FAQ page will have a dynamic index on top of content, when is visited with a mobile device **[DONE !]**
 * Google Analytics js script will be added. (DarwinNE, you need to open a free analytics account with big G)
-* I will add meta-description tags on all pages
+* I will add meta-description tags on all pages **[DONE !]**
 * I will try to make tables more responsive
 * A footer will be added on all pages
 
