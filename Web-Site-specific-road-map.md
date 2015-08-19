@@ -5,7 +5,7 @@ The following is the current **roadmap for FidoCadJ web site**. We are going to 
 **General website polishing and improvement, proposals:**
 * Change the menu item label "about" in a more immediate and traditional "home" **[DONE !]**
 * Keep a hierarchical organization for storing resources such as images, currently at the same level of pages **[DONE !]**
-* Delete the current "download" link in the menu and add a big Download button with the most popular version. One might choose alternative versions from a selector menu. The download page will however remain useful for providing additional information.
+* Delete the current "download" link in the menu and add a big Download button with the most popular version. One might choose alternative versions from a selector menu. The download page will however remain useful for providing additional information. [See issue 13](https://github.com/DarwinNE/FidoCadJ/issues/13)
 * The former Download button will be "Development" or "Contribute", a brand new page with information for good men that want to help us!
 * The image's name all around the website will be Search Engine Optimized.
 * CSS code will be minified through an external free web service. The native code will be preserved in a no-indexed folder.
@@ -15,7 +15,7 @@ The following is the current **roadmap for FidoCadJ web site**. We are going to 
 * Google Analytics js script will be added. (DarwinNE, you need to open a free analytics account with big G)
 * I will add meta-description tags on all pages (MightyThor) **[DONE !]**
 * I will try to make tables more responsive (MightyThor).
-* A footer will be added on all pages.
+* A footer will be added on all pages. [See issue 10](https://github.com/DarwinNE/FidoCadJ/issues/10)
 
 **The internationalization of website**
 * We will need a classic language-folder tree for content storing and organization.
