@@ -24,4 +24,4 @@ The following is the current **roadmap for FidoCadJ web site**. We are going to 
 * I will translate the website content in Italian by myself (MightyThor).
 * All the pages will be PHP coded. We will run it locally, since the server on GitHub does not support PHP. From that moment, we will save the generated HTML code, localized in different languages and made it available on the site. But if we will move the web site on a server that can run PHP, or GitHub changes its policy about server-side script execution, we will have a dynamic PHP web site ready to go.
 
-If someone want to partecipate in website development, he can modify this file.
+If you want to partecipate in website development, open a new issue with a "website" label.
