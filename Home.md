@@ -20,12 +20,13 @@ SourceForge.
 - Transfer the bugs reports (at least the relevant ones) from
      SourceForge tracking system here to GitHub.
 
-- Change the name of the package src/net/sourceforge/fidocadj
+- Should we change the name of the package src/net/sourceforge/fidocadj
      into a more appropriate one (which one? It must be 
-     discussed)
+     discussed). After all is only a matter of an internal name.
+
 
 - Implement the "Copy, splitting non standard macros" in the
-    Android version.
+    Android version https://github.com/DarwinNE/FidoCadJ/issues/29 
 
 If you have some ideas on how to help us on those things,
 please manifest yourself!
