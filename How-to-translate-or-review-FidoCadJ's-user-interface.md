@@ -2,9 +2,13 @@ Translating the FidoCadJ user interface is quite easy!
 
 All is contained in some resource files which are dynamically loaded by
 FidoCadJ whenever a message is be shown. Those files are called
-MessagesBundle_aa_BB.properties and are contained in the trunk/bin directory
-of FidoCadJ sources. They are also packed in the bin directory of the
-fidocadj.jar archive. The letters aa stand for the user language code and BB
+MessagesBundle_aa_BB.properties and are contained in the bin directory
+of FidoCadJ master branch:
+
+https://github.com/DarwinNE/FidoCadJ/tree/master/bin
+
+They are also packed in the bin directory of the fidocadj.jar archive. In the file name, 
+the letters aa stand for the user language code and BB
 for the country code corresponding to the locale of the translation. For
 example, the file MessagesBundle_en_US.properties contains the English version
 for the United States locale.
@@ -62,14 +66,16 @@ Rotate = Ruota elemento
 Mirror_E = Specchia elemento
 ...
 ``````
-Be careful that sometimes at the end of the messages there are some spaces
+Be careful that sometimes at the end of the messages there are spaces,
 useful for the correct formatting. You may put them also in the new version of
 the file.
 
 When you have finished the translation, you may copy the file with the correct
-name in the bin directory of FidoCadJ. If the application recognize that a
-language resource file corresponding to the operating system local is present,
+name in the bin directory of FidoCadJ and run FidoCadJ from sources. If the application 
+recognizes that a language resource file corresponding to the operating system local is present,
 it just load it. If it is missing, the English version is loaded.
+If you want to test your work, you can employ the -l option when launching the 
+program by the command line.
 
 If you prepare a translation of the FidoCadJ user interface in your language,
 please keep us informed. We will review it and include in the next version of
