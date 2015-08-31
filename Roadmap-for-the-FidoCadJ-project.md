@@ -1,5 +1,3 @@
-# Roadmap for the FidoCadJ project.
-
 Dear developers,
   we are really seeking for help about the FidoCadJ project.
 Here is a list of things which may be done in a next future.
