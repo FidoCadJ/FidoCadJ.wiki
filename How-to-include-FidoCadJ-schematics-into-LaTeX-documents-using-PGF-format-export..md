@@ -22,7 +22,7 @@ and bold labels have to be enclosed with the **\textbf** directive:
 
 and so on..
 
-The following is a simple circuit FidoCadJ code ready to be exported to a PGF file:
+The following is a simple circuit FidoCadJ code, ready to be exported to a PGF file:
 <!--
 **[FIDOCAD]**<br>
 **FJC C 1.5**<br>
