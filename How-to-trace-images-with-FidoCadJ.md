@@ -110,3 +110,7 @@ For those who do not use Windows, there is [CThruView](http://cthruview.sourcefo
 You must use the Java Virtual Machine 1.6. With newer versions the _click through_ option and perhaps other things do not work (as happened to me). Although the JVM 1.6 can co-exist with newer versions I did not want to install it, so I have not finished trying this program.
 
 If anyone wants to try it, I'll be happy to integrate his impressions and images.
+***
+**Go to the [Italian version](http://www.electroyou.it/guidob/wiki/come-ricalcare-immagini-con-fidocadj)**
+
+**Go to another [English version](http://www.electroyou.it/guidob/wiki/how-to-trace-images-with-fidocadj)**
