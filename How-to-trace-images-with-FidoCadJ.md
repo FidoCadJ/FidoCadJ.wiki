@@ -1,6 +1,6 @@
-**Go to the [Italian version](http://www.electroyou.it/guidob/wiki/come-ricalcare-immagini-con-fidocadj)**
+**Go to the [Italian version](http://www.electroyou.it/guidob/wiki/come-ricalcare-immagini-con-fidocadj) on ElectroYou**
 
-**Go to another [English version](http://www.electroyou.it/guidob/wiki/how-to-trace-images-with-fidocadj)**
+**Go to another [English version](http://www.electroyou.it/guidob/wiki/how-to-trace-images-with-fidocadj) on ElectroYou**
 
 ***
 
@@ -111,6 +111,6 @@ You must use the Java Virtual Machine 1.6. With newer versions the _click throug
 
 If anyone wants to try it, I'll be happy to integrate his impressions and images.
 ***
-**Go to the [Italian version](http://www.electroyou.it/guidob/wiki/come-ricalcare-immagini-con-fidocadj)**
+**Go to the [Italian version](http://www.electroyou.it/guidob/wiki/come-ricalcare-immagini-con-fidocadj) on ElectroYou**
 
-**Go to another [English version](http://www.electroyou.it/guidob/wiki/how-to-trace-images-with-fidocadj)**
+**Go to another [English version](http://www.electroyou.it/guidob/wiki/how-to-trace-images-with-fidocadj) on ElectroYou**
