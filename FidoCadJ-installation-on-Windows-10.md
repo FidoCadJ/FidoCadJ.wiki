@@ -1,5 +1,9 @@
 In this short tutorial, I will show the steps for FidoCadJ installation on 64bit Windows® 10  
 
+FidoCadJ package for Windows is available in two formats: **msi** file and **jar** file; if you prefer installing by Windows Software Manager, you may use **msi** file and you will find application icon in the Start menu  
+
+In this tutorial I will show the installation with **jar** file and in both installation types, you will get a working FidoCadJ application
+
 1. First step is Java Virtual Machine (JVM) package installation; you can go [here](https://www.java.com/en/download/) and click "Free Java Download"  
 You will be asked to download a setup file; after download, double clicking on the setup file will start JVM installation, you may choose default settings but I suggest to tick off Amazon Tools plugins  
 I installed JVM in the path:  
