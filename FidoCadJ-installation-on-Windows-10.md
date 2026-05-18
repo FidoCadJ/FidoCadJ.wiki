@@ -9,7 +9,7 @@ You will be asked to download a setup file; after download, double clicking on t
 I installed JVM in the path:  
 `C:\Program Files (x86)\Java\jre1.8.0_91\`  
 
-2. Second step is FidoCadJ application; you may go to http://darwinne.github.io/FidoCadJ/download.html and download FidoCadj **jar** file to your Desktop (see the image)  
+2. Second step is FidoCadJ application; you may go to https://github.com/FidoCadJ/FidoCadJ/releases and download FidoCadj **jar** file to your Desktop (see the image)  
 
 ![Windows 10 Desktop](https://cloud.githubusercontent.com/assets/19422948/15453488/48ddd2fa-2018-11e6-81f6-af18b852be5b.png)  
 
